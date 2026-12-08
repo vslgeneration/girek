@@ -1,16 +1,16 @@
-# girék
+# Girék
 
 Your private remote workspace, in a Windows desktop app.
 
-[Download girék for Windows](https://github.com/vslgeneration/girek/releases/latest/download/Girek-Windows.zip)
+[Download Girék for Windows](https://github.com/vslgeneration/girek/releases/latest/download/Girek-Windows.zip)
 
 Extract the ZIP, then run **Install girek.cmd** to create a desktop shortcut, or open **girek.exe** directly. Windows 10/11 x64 and Microsoft Edge WebView2 Runtime are required.
 
 Give each PC a name on first launch. Every Windows installation can host and connect. Computers signed in to the same Tailscale owner account appear automatically; choose a ready PC to open its workspace. iPhones are viewers and do not appear as Windows hosts.
 
-girék prepares Tailscale and screen capture automatically. If necessary, complete the first Tailscale account sign-in and approve the one-time Windows setup prompt. Tailscale must stay connected on both devices, but its window can stay closed. HTTPS Serve may require enabling HTTPS in your tailnet; Funnel is not required.
+Girék prepares Tailscale and screen capture automatically. If necessary, complete the first Tailscale account sign-in and approve the one-time Windows setup prompt. Tailscale must stay connected on both devices, but its window can stay closed. HTTPS Serve may require enabling HTTPS in your tailnet; Funnel is not required.
 
-Closing the window keeps girék and its host in the system tray. Use **Quit girék** from its tray icon to stop both. The host PC must remain awake and unlocked.
+Hover **Quick access** in the tray menu to choose a ready PC and connect directly. **Open Girék** restores the main window. Closing the window keeps Girék and its host in the system tray. Use **Quit Girék** from its tray icon to stop both. The host PC must remain awake and unlocked.
 
 On iPhone, use the host’s private HTTPS address in Safari. Add it to the Home Screen for an app-like, edge-to-edge workspace. Slide one finger to move the visible pointer, tap to click at its position, hold then slide to drag, and pinch to zoom. The keyboard button opens direct typing into the selected PC field.
 
