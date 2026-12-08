@@ -12,7 +12,7 @@ girék prepares Tailscale and screen capture automatically. If necessary, comple
 
 Closing the window keeps girék and its host in the system tray. Use **Quit girék** from its tray icon to stop both. The host PC must remain awake and unlocked.
 
-On iPhone, use the host’s private HTTPS address in Safari. Add it to the Home Screen for an app-like, edge-to-edge workspace.
+On iPhone, use the host’s private HTTPS address in Safari. Add it to the Home Screen for an app-like, edge-to-edge workspace. Slide one finger to move the visible pointer, tap to click at its position, hold then slide to drag, and pinch to zoom. The keyboard button opens direct typing into the selected PC field.
 
 ## Updates
 
