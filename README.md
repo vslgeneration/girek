@@ -10,7 +10,7 @@ Give each PC a name on first launch. Every Windows installation can host and con
 
 Girék prepares Tailscale and screen capture automatically. If necessary, complete the first Tailscale account sign-in and approve the one-time Windows setup prompt. Tailscale must stay connected on both devices, but its window can stay closed. HTTPS Serve may require enabling HTTPS in your tailnet; Funnel is not required.
 
-Hover **Quick access** in the tray menu to choose a ready PC and connect directly. **Open Girék** restores the main window. Closing the window keeps Girék and its host in the system tray. Use **Quit Girék** from its tray icon to stop both. The host PC must remain awake and unlocked.
+Hover **Quick access** in the tray menu to choose a ready PC and connect directly. **Open Girék** restores the main window. Closing the window keeps Girék and its host in the system tray. Use **Quit Girék** from its tray icon to stop both. The host PC must remain awake and unlocked. A lime border marks a live remote session on the captured monitor. Open **Display** during a session to choose stream resolution, Fit/Fill, fullscreen, and the **Maximum quality** preset (60 FPS target, 80 Mbps). Streaming resolution does not change the physical monitor settings. Windows Graphics Capture is preferred when available, with DirectX and GDI fallbacks.
 
 On iPhone, use the host’s private HTTPS address in Safari. Add it to the Home Screen for an app-like, edge-to-edge workspace. Slide one finger to move the visible pointer, tap to click at its position, hold then slide to drag, and pinch to zoom. The keyboard button opens direct typing into the selected PC field.
 
